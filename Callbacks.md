@@ -23,6 +23,8 @@ f_c = @cfunction(f, Cvoid, (Int32, UInt32, UInt32))
 ```
 and in turn `f_c` is last argument passed to the `callback` function.
 
+#### Example
+
 An example of using `callback` would be to toggle the led when pressing a button.
 ```julia
 p = pigpio_start()
