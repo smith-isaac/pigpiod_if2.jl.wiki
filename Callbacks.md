@@ -1,3 +1,5 @@
+**In testing stage right now**
+
 Since the [callback](https://abyz.me.uk/rpi/pigpio/pdif2.html#callback) and [callback_ex](https://abyz.me.uk/rpi/pigpio/pdif2.html#callback_ex) functions require functions to call when the specified event occurs, the user must convert the desired function to a C function (`f::Ptr{Nothing}`) before passing to `callback`/`callback_ex`
 
 ## `callback`
